@@ -16,3 +16,8 @@ This template is composed of two submodules
 
 ## Netlify
 - [Netlify CMS](netlify/netlify-cms.md)
+
+## Documentions 
+- [Hugo](https://gohugo.io/)
+- [Bootstrap](https://getbootstrap.com/)
+- [Netlify CMS](https://www.netlifycms.org/)
