@@ -9,13 +9,13 @@ This template is composed of two submodules
 - [Commands](commands.md)
 
 ## Design System
-- [Framework](design-system/framework.md)
-- [Sections](design-system/sections.md)
-- [Blocks](design-system/blocks.md)
-- [Customization](design-system/customization.md)
+- [Framework](framework.md)
+- [Sections](sections.md)
+- [Blocks](blocks.md)
+- [Customization](customization.md)
 
 ## Netlify
-- [Netlify CMS](netlify/netlify-cms.md)
+- [Netlify CMS](netlify-cms.md)
 
 ## Documentions 
 - [Hugo](https://gohugo.io/)
