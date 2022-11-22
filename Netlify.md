@@ -1,1 +1,1 @@
-Netlify CMS
+[Netlify CMS](netlify-cms)
