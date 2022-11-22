@@ -15,7 +15,7 @@ This template is composed of two submodules
 - [Customization](Customization)
 
 ## Netlify
-- [Netlify CMS](Netlify-cms)
+- [Netlify configuration](Netlify)
 
 ## Documentions 
 - [Hugo](https://gohugo.io/)
