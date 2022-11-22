@@ -1,0 +1,16 @@
+- Alert
+- [Call to action](block-cta)
+- [Editorial](block-editorial)
+- Embed
+- Figure
+- Gallery
+- Gauges
+- Infos
+- Images
+- Latest
+- Map
+- Paragraph
+- Pushes
+- [Quote](block-quote)
+- Selected projects
+- Title
