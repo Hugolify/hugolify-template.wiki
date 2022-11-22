@@ -6,7 +6,7 @@ To lighten and make the code more semantic and readable, as well as to facilitat
 ## Example
 
 Original bootstrap DOM
-```
+```html
 <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3">
   <div class="col">
     <div class="card">
@@ -16,7 +16,7 @@ Original bootstrap DOM
 ```
 
 Hugolify DOM for posts grid
-```
+```html
 <div class="posts">
   <div>
     <article class="post">
@@ -26,7 +26,7 @@ Hugolify DOM for posts grid
 ```
 
 Hugolify SASS for posts grid
-```
+```css
 .posts
   @extend .row
   @extend .row-cols-1
