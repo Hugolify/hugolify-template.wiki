@@ -4,18 +4,18 @@ This template is composed of two submodules
 
 
 ## Settings
-- [Install](install.md)
-- [Update](update.md)
-- [Commands](commands.md)
+- [Install](Install)
+- [Update](Update)
+- [Commands](Commands)
 
 ## Design System
-- [Framework](framework.md)
-- [Sections](sections.md)
-- [Blocks](blocks.md)
-- [Customization](customization.md)
+- [Framework](Framework)
+- [Sections](Sections)
+- [Blocks](Blocks)
+- [Customization](Customization)
 
 ## Netlify
-- [Netlify CMS](netlify-cms.md)
+- [Netlify CMS](Netlify-cms)
 
 ## Documentions 
 - [Hugo](https://gohugo.io/)
