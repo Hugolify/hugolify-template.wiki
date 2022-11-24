@@ -15,6 +15,9 @@ This template is composed of two submodules
 - [Blocks](Blocks)
 - [Customization](Customization)
 
+## Hugo
+- [Post processing](Post-processing)
+
 ## Netlify
 - [Netlify configuration](Netlify)
 
