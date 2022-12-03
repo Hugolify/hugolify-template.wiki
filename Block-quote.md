@@ -1,4 +1,4 @@
-Affiche une citation et son auteur.
+Displays a quote and its author.
 
 ## Frontmatter
 ```yml
