@@ -14,10 +14,11 @@ blocks:
 ```
 
 ## Netlify CMS
-- Bouton `object`
+- CTA `object`
   - Title `string`
-  - Texte `string`
-  - Bouton `object`
-    - Texte `string`
+  - Text `string`
+  - Button `object`
+    - Text `string`
     - URL `string`
     - Blank `boolean`
+  - background `boolean`
