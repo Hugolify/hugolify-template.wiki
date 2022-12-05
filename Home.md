@@ -15,11 +15,15 @@ This template is composed of two submodules
 - [Blocks](Blocks)
 - [Customization](Customization)
 
-## Hugo
-- [Post processing](Post-processing)
-
 ## Netlify
 - [Netlify configuration](Netlify)
+
+## Development
+### Hugo
+- [Post processing](Post-processing)
+
+### SASS
+- [Guidelines](https://sass-guidelin.es/)
 
 ## Documentions 
 - [Hugo](https://gohugo.io/)
