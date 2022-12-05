@@ -1,8 +1,8 @@
 - Alert
 - [Call to action](block-cta)
 - [Editorial](block-editorial)
-- Embed
-- Figure
+- [Embed](block-embed)
+- [Figure](block-figure)
 - Gallery
 - Gauges
 - Infos
