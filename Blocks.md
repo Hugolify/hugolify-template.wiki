@@ -14,8 +14,9 @@
 - Paragraph
 - Pushes
 - [Quote](block-quote)
-- Selected casestudies
-- Selected posts
-- Selected projects
-- Selected publications
+- Selected 
+  - casestudies
+  - posts
+  - projects
+  - publications
 - Title
