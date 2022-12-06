@@ -1,6 +1,6 @@
 16 blocks available
 
-- Alert
+- [Alert](block-alert)
 - [Call to action](block-cta)
 - [Editorial](block-editorial)
 - [Embed](block-embed)
