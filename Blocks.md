@@ -1,3 +1,5 @@
+16 blocks available
+
 - Alert
 - [Call to action](block-cta)
 - [Editorial](block-editorial)
@@ -8,7 +10,7 @@
 - Infos
 - Images
 - Latest
-- Map
+- [Map](block-map)
 - Paragraph
 - Pushes
 - [Quote](block-quote)
