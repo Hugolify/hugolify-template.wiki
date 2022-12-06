@@ -2,11 +2,11 @@
 
 - [Alert](block-alert)
 - [Call to action](block-cta)
+- Datas
 - [Editorial](block-editorial)
 - [Embed](block-embed)
 - [Figure](block-figure)
-- Gallery
-- Gauges
+- [Gallery](block-gallery)
 - Infos
 - Images
 - Latest
@@ -14,5 +14,8 @@
 - Paragraph
 - Pushes
 - [Quote](block-quote)
+- Selected casestudies
+- Selected posts
 - Selected projects
+- Selected publications
 - Title
