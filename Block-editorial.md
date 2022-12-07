@@ -38,7 +38,7 @@ blocks:
 
 ## Params
 
-Taille de l’image
+Image size
 ```yml
 params:
   blocks:
