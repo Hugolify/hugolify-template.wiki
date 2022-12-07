@@ -1,18 +1,24 @@
 Displays a centered embed.
 
+## HTML
+https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/embed.html
+
+## SASS
+https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_embed.sass
+
 ## Frontmatter
 ```yml
 blocks:
   - type: embed
-    title:
-    text:
-    embed:
+    title: ""
+    text: ""
+    embed: ""
     background: false
 ```
 
 ## Netlify CMS
 - Embed `object`
-  - Title `string`
-  - Text `string`
-  - Embed `text`
+  - title `string`
+  - text `string`
+  - embed `text`
   - background `boolean`
