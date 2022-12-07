@@ -1,32 +1,40 @@
-Affiche un bloc avec contenu (titre, texte, bouton) à gauche et image à droite (possible d’inverser le sens). En mobile l’image est en premier.
+Displays a block with content (title, text, button) on the left and image on the right (possible to reverse the direction). In mobile the image is first.
+
+## HTML
+https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/editorial.html
+
+## SASS
+https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_editorial.sass
 
 ## Frontmatter
 ```yml
 blocks:
   - type: editorial
-    direction: ltr
-    title:
-    text:
+    direction: ""
+    title: ""
+    text: ""
     cta:
-      text:
-      url: 
+      text: ""
+      url:  ""
       blank: false
     image:
-      src:
-      alt:
+      src: ""
+      alt: ""
 ```
 
 ## Netlify CMS
-- Direction `select` (ltr ou rtl)
-- Titre `string`
-- Texte `markdown`
-- Bouton `object`
-  - Texte `string`
-  - URL `string`
-  - Blank `boolean`
-- Image `object`
-  - Source `image`
-  - Alt `string`
+- direction `select`
+  - ltr
+  - rtl
+- title `string`
+- text `markdown`
+- button `object`
+  - text `string`
+  - url `string`
+  - blank `boolean`
+- image `object`
+  - src `image`
+  - alt `string`
 
 ## Params
 
