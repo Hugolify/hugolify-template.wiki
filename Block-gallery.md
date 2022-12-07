@@ -2,31 +2,37 @@ Displays an images gallery
 
 > TODO: add lightbox with legend and credit
 
+## HTML
+https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/gallery.html
+
+## SASS
+https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_gallery.sass
+
 ## Frontmatter
 ```yml
 blocks:
   - type: gallery
-    title:
-    text:
-    column:
+    title: ""
+    text: ""
+    column: ""
     gallery:
       image
-        src:
-        alt:
-        legend:
-        credit:
+        src: ""
+        alt: ""
+        legend: ""
+        credit: ""
     background: false
 ```
 
 ## Netlify CMS
 - Gallery `object`
-  - Titre `string`
-  - Text `string`
-  - Column `number` [3…6]
-  - Gallery `list`
-    - Image `object`
-      - Src `image`
-      - Alt `string`
-      - Legend `string`
-      - Credit `markdown`
+  - title `string`
+  - text `string`
+  - column `number` [3…6]
+  - gallery `list`
+    - image `object`
+      - src `image`
+      - alt `string`
+      - legend `string`
+      - credit `markdown`
   - background `boolean`
