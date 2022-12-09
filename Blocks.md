@@ -12,7 +12,7 @@
 - Latest
 - [Map](block-map)
 - Paragraph
-- (Pushes](block-pushes)
+- [Pushes](block-pushes)
 - [Quote](block-quote)
 - Selected 
   - casestudies
