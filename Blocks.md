@@ -7,7 +7,7 @@
 - [Embed](block-embed)
 - [Figure](block-figure)
 - [Gallery](block-gallery)
-- Infos
+- [Informations](block-informations)
 - Images
 - Latest
 - [Map](block-map)
