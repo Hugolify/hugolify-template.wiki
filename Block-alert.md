@@ -16,9 +16,9 @@ blocks:
 ```
 
 ## Netlify CMS
-- Alert `object`
-  - Text `markdown`
-  - State `select`
+- alert `object`
+  - text `markdown`
+  - state `select`
     - light
     - warning
     - danger
