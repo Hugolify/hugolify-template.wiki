@@ -9,7 +9,7 @@
 - [Gallery](block-gallery)
 - [Informations](block-informations)
 - [Images](block-images)
-- Latest
+- [Latest](block-latest)
 - [Map](block-map)
 - [Paragraph](block-paragraph)
 - [Pushes](block-pushes)
