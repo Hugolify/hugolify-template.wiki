@@ -8,7 +8,7 @@
 - [Figure](block-figure)
 - [Gallery](block-gallery)
 - [Informations](block-informations)
-- Images
+- [Images](block-images)
 - Latest
 - [Map](block-map)
 - [Paragraph](block-paragraph)
