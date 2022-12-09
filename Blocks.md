@@ -19,4 +19,4 @@
   - posts
   - projects
   - publications
-- Title
+- [Title](block-title)
