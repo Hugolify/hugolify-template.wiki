@@ -1,0 +1,42 @@
+Displays datas with gauges or not in column.
+
+## HTML
+https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/datas.html
+
+## SASS
+https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_datas.sass
+
+## Frontmatter
+```yml
+blocks:
+  - type: datas
+    title: ""
+    text: ""
+    column: ""
+    show_gauge: false
+    show_color: false
+    items:
+      prefix: ""
+      value: ""
+      suffix: ""
+      limit: 100
+      title: ""
+      text: ""
+    background: false
+```
+
+## Netlify CMS
+- Datas `object`
+  - title `string`
+  - text `string`
+  - column `number` [3…6]
+  - show_gauge `boolean`
+  - show_color `boolean`
+  - items `list`
+    - prefix `string`
+    - value `number`
+    - suffix `string`
+    - limit `number`
+    - title `string`
+    - text `string`
+  - background `boolean`
