@@ -12,6 +12,8 @@ blocks:
   - type: paragraph
     title: ""
     text: ""
+    grid: ""
+    align: ""
     background: false
 ```
 
@@ -19,4 +21,13 @@ blocks:
 - paragraph `object`
   - title `string`
   - text `markdown`
+  - grid `select`
+    - small
+    - medium
+    - large
+    - full
+  - align `select`
+    - start
+    - end
+    - center
   - background `boolean`
