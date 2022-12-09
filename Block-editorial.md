@@ -23,18 +23,19 @@ blocks:
 ```
 
 ## Netlify CMS
-- direction `select`
-  - ltr
-  - rtl
-- title `string`
-- text `markdown`
-- button `object`
-  - text `string`
-  - url `string`
-  - blank `boolean`
-- image `object`
-  - src `image`
-  - alt `string`
+- editorial `object`
+  - direction `select`
+    - ltr
+    - rtl
+  - title `string`
+  - text `markdown`
+  - button `object`
+    - text `string`
+    - url `string`
+    - blank `boolean`
+  - image `object`
+    - src `image`
+    - alt `string`
 
 ## Params
 
