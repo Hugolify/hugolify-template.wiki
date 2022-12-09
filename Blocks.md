@@ -11,7 +11,7 @@
 - Images
 - Latest
 - [Map](block-map)
-- Paragraph
+- [Paragraph](block-paragraph)
 - [Pushes](block-pushes)
 - [Quote](block-quote)
 - Selected 
