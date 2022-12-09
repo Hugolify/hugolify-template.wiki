@@ -30,4 +30,5 @@ blocks:
     - small
     - medium
     - large
+    - full
   - background `boolean`
