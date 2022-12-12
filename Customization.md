@@ -1,11 +1,11 @@
-Pour remplacer ou ajouter du style, structure, contenu…
+To replace or add style, structure, content…
 
 ## SASS
-Un fichier `_variables` dans le dossier abstracts permet d'ajouter des variables de bootstrap.
-[liste disponible sur github](https://github.com/twbs/bootstrap/blob/v5.2.2/scss/_variables.scss)
+A `_variables` file in the abstracts folder allows to add bootstrap variables.
+[Available list on Github](https://github.com/twbs/bootstrap/blob/v5.2.2/scss/_variables.scss)
 
-### Override de fichier
-L'override de fichier sass est possible en gardant la même arborescence.
+### File override
+The sass files override is possible by keeping the same tree structure and allows to overwrite the style of the theme to replace it with a specific style.
 
 Example :
 ```
@@ -17,12 +17,12 @@ components
 main.sass
 ```
 
-### Merge de fichier
-Pour merge des fichiers sass (n'écrasera pas le style du thème), il est nécessaire de reproduire la même arborescence dans un dossier theme et d'indiquer les fichiers dans main.sass.
+### File merge
+The SASS files merge allows you to add style to that of the theme. To merge SASS files, it is necessary to reproduce the same tree structure in a folder called `site` and to indicate the files in main.sass.
 
 Example :
 ```
-themes
+site
   components
     sections
       _author.sass
@@ -30,7 +30,7 @@ main.sass
 ```
 
 ## HTML
-L'override de fichier HTML est possible en gardant la même arborescence.
+The HTML files override is possible by keeping the same tree structure.
 
 Example :
 ```
@@ -41,9 +41,42 @@ layout
 ```
 
 ## Netlify CMS
-Il est possible d’overrider un ou plusieurs fichiers du dossier admin, il est nécessaire de reproduire la même arborescence dans un dossier static2/admin 
+3 settings files are available to customize admin. See originals settings files here:
+```
+static1
+  admin
+    app
+      settings
+        available-blocks.js
+        available-collections.js
+        available-sections.js
+```
+
+The javascript files override is possible by keeping the same tree structure in `static2` folder.
 ```
 static2
   admin
-    …
+    app
+      settings
+        available-blocks.js
+        available-collections.js
+        available-sections.js
+```
+
+You could add some specifics blocks.
+```
+static2
+  admin
+    app
+      blocks
+        …
+```
+
+Or specifics collections.
+```
+static2
+  admin
+    app
+      content
+        …
 ```
