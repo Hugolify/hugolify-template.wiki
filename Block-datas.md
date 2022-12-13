@@ -29,7 +29,7 @@ blocks:
 - Datas `object`
   - title `string`
   - text `string`
-  - column `number` [3…6]
+  - column `number` [2…6]
   - show_gauge `boolean`
   - show_color `boolean`
   - items `list`
