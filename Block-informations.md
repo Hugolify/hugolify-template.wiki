@@ -32,7 +32,7 @@ blocks:
 - Informations `object`
   - title `string`
   - text `string`
-  - column `number` [3…6]
+  - column `number` [2…6]
   - items `list`
     - icon `string`
     - image `object`
