@@ -2,6 +2,6 @@
 - [Install](Install)
 
 ## Design System
-- [Sections](Sections)
+- [Content sections](Content sections)
 - [Blocks](Blocks)
 - [Customization](Customization)
