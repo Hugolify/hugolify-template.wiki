@@ -11,7 +11,7 @@ This template is composed of two submodules
 
 ## Design System
 - [Framework](Framework)
-- [Sections](Sections)
+- [Content sections](content-sections)
 - [Blocks](Blocks)
 - [Customization](Customization)
 
