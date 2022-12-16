@@ -25,7 +25,7 @@ This template is composed of two submodules
 ### SASS
 - [Guidelines](https://sass-guidelin.es/)
 
-## Documentions 
+## Additional documentions 
 - [Hugo](https://gohugo.io/)
 - [Bootstrap](https://getbootstrap.com/)
 - [Netlify CMS](https://www.netlifycms.org/)
