@@ -1,4 +1,4 @@
-## Type
+## Types
 
 - Posts
 - Pages
@@ -9,5 +9,6 @@
 ## Taxonomies
 
 - Categories (posts)
+- Tags (posts)
 - Authors (posts)
 - Types (project)
