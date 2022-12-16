@@ -23,7 +23,7 @@ This template is composed of two submodules
 - [Post processing](Post-processing)
 
 ### SASS
-- [Guidelines](https://sass-guidelin.es/)
+- [Guidelines](sass-guidelines)
 
 ## Additional documentions 
 - [Hugo](https://gohugo.io/)
