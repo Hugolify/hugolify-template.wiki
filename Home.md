@@ -16,7 +16,8 @@ This template is composed of two submodules
 - [Customization](Customization)
 
 ## Netlify
-- [Netlify configuration](Netlify)
+- [Identity and Gateway](Netlify)
+- [Large Media](Netlify-Large-Media)
 
 ## Development
 ### Hugo
