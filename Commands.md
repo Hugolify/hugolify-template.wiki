@@ -1,3 +1,3 @@
-* Pour lancer Hugo en livereload : `yarn watch`
-* Pour lancer Netlify CMS en localhost (dans un autre terminal) : `yarn cms`
-* Pour build le site : `yarn build`
+* To launch Hugo project with livereload: `yarn watch`
+* To launch Netlify CMS in localhost (in a second terminal): `yarn cms`
+* To build the project: `yarn build`
