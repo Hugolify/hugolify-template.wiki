@@ -1,3 +1,7 @@
+## Use template 
+Create your repository with Hugolify template
+https://github.com/sebousan/hugolify-template/generate
+
 ## Repository clone
 
 Clone with submodules
