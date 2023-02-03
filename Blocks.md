@@ -16,6 +16,7 @@
 - [Quote](block-quote)
 - Selected 
   - casestudies
+  - persons
   - posts
   - projects
   - publications
