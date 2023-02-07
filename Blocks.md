@@ -9,6 +9,7 @@
 - [Gallery](block-gallery)
 - [Informations](block-informations)
 - [Images](block-images)
+- [Instagram](block-instagram)
 - [Latest](block-latest)
 - [Map](block-map)
 - [Paragraph](block-paragraph)
