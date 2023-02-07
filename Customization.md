@@ -23,8 +23,7 @@ Example :
 ```
 site
   components
-    sections
-      _author.sass
+    _author.sass
 main.sass
 ```
 
