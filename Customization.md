@@ -2,7 +2,7 @@ To replace or add style, structure, content…
 
 ## SASS
 A `_variables` file in the abstracts folder allows to add bootstrap variables.
-[Available list on Github](https://github.com/twbs/bootstrap/blob/v5.2.2/scss/_variables.scss)
+[Available list on Github](https://github.com/twbs/bootstrap/blob/v5.2.3/scss/_variables.scss)
 
 ### File override
 The sass files override is possible by keeping the same tree structure and allows to overwrite the style of the theme to replace it with a specific style.
@@ -12,8 +12,7 @@ Example :
 abstract
   _variables.sass
 components
-  sections
-    _author.sass
+  _author.sass
 main.sass
 ```
 
