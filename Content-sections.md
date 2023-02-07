@@ -11,4 +11,5 @@
 - Categories (posts)
 - Tags (posts)
 - Authors (posts)
-- Types (project)
+- Types (projects)
+- Tags (projects)
