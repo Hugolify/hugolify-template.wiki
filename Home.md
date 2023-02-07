@@ -8,6 +8,7 @@ several mods
 * Projects tags: [Hugolify theme projects tags](https://github.com/hugolify/hugolify-theme-projects-tags)
 * Projects types: [Hugolify theme projects types](https://github.com/hugolify/hugolify-theme-projects-types)
 * Publications: [Hugolify theme publications](https://github.com/hugolify/hugolify-theme-publications)
+* Publications concerned: [Hugolify theme publications](https://github.com/hugolify/hugolify-theme-publications-concerned)
 * Casestudies: [Hugolify theme casestudies](https://github.com/hugolify/hugolify-theme-casestudies)
 * Persons: [Hugolify theme persons](https://github.com/hugolify/hugolify-theme-persons)
 
