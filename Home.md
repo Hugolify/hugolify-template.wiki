@@ -1,7 +1,18 @@
 ## Dependencies
-This template is composed of two submodules
-* Theme: [Hugolify theme](https://github.com/sebousan/hugolify-theme)
-* Admin: [Hugolify Netlify CMS](https://github.com/sebousan/hugolify-netlify-cms)
+This template is composed of:
+
+several mods
+* Theme: [Hugolify theme](https://github.com/hugolify/hugolify-theme)
+* Posts: [Hugolify theme posts](https://github.com/hugolify/hugolify-theme-posts)
+* Projects: [Hugolify theme projects](https://github.com/hugolify/hugolify-theme-projects)
+* Projects tags: [Hugolify theme projects tags](https://github.com/hugolify/hugolify-theme-projects-tags)
+* Projects types: [Hugolify theme projects types](https://github.com/hugolify/hugolify-theme-projects-types)
+* Publications: [Hugolify theme publications](https://github.com/hugolify/hugolify-theme-publications)
+* Casestudies: [Hugolify theme casestudies](https://github.com/hugolify/hugolify-theme-casestudies)
+* Persons: [Hugolify theme persons](https://github.com/hugolify/hugolify-theme-persons)
+
+submodule
+* Admin: [Hugolify Netlify CMS](https://github.com/hugolify/hugolify-netlify-cms)
 
 
 ## Settings
