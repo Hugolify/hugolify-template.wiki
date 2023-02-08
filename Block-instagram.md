@@ -32,7 +32,7 @@ blocks:
   - title `string`
   - text `string`
   - token `string`
-  - limit `number`
+  - limit `number` [2…6]
   - button `object`
     - text `string`
     - url `string`
