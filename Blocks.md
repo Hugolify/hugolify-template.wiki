@@ -1,10 +1,11 @@
-16 blocks available
+18 blocks available
 
 - [Alert](block-alert)
 - [Call to action](block-cta)
 - [Datas](block-datas)
 - [Editorial](block-editorial)
 - [Embed](block-embed)
+- [FAQ](block-faq)
 - [Figure](block-figure)
 - [Gallery](block-gallery)
 - [Informations](block-informations)
