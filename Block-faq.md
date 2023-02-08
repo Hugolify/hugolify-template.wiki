@@ -14,6 +14,7 @@ blocks:
     text: ""
     items:
       title: ""
+      text: ""
     background: false
 ```
 
