@@ -4,6 +4,9 @@ This template is composed of:
 several mods
 * Theme: [Hugolify theme](https://github.com/hugolify/hugolify-theme)
 * Posts: [Hugolify theme posts](https://github.com/hugolify/hugolify-theme-posts)
+* Posts categories: [Hugolify theme posts categories](https://github.com/hugolify/hugolify-theme-posts-categories)
+* Posts tags: [Hugolify theme posts tags](https://github.com/hugolify/hugolify-theme-posts-tags)
+* Posts authors: [Hugolify theme posts authors](https://github.com/hugolify/hugolify-theme-posts-authors)
 * Projects: [Hugolify theme projects](https://github.com/hugolify/hugolify-theme-projects)
 * Projects tags: [Hugolify theme projects tags](https://github.com/hugolify/hugolify-theme-projects-tags)
 * Projects types: [Hugolify theme projects types](https://github.com/hugolify/hugolify-theme-projects-types)
