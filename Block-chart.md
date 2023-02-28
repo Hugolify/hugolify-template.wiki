@@ -22,7 +22,8 @@ blocks:
         label: ""
         value: ""
         color: ""
-      json: ""
+      data:
+        json: ""
     background: false
 ```
 
@@ -40,5 +41,6 @@ blocks:
       - label `string`
       - value `number`
       - color `color`
-    - json `code`
+    - data `code`
+      - json `string`
   - background `boolean`
