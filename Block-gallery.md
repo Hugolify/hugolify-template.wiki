@@ -1,10 +1,10 @@
 Displays an images gallery
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/gallery.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/gallery.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_gallery.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_gallery.sass
 
 ## Frontmatter
 ```yml
