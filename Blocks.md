@@ -2,6 +2,7 @@
 
 - [Alert](block-alert)
 - [Call to action](block-cta)
+- [Chart](block-chart)
 - [Datas](block-datas)
 - [Editorial](block-editorial)
 - [Embed](block-embed)
