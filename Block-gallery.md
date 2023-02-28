@@ -1,7 +1,5 @@
 Displays an images gallery
 
-> TODO: add lightbox with legend and credit
-
 ## HTML
 https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/gallery.html
 
