@@ -16,7 +16,6 @@ This template is composed of mods:
 * Expertises: [Hugolify theme expertises](https://github.com/hugolify/hugolify-theme-expertises)
 * Persons: [Hugolify theme persons](https://github.com/hugolify/hugolify-theme-persons)
 * Persons statutes: [Hugolify theme persons statutes](https://github.com/hugolify/hugolify-theme-persons-statutes)
-
 * Admin: [Hugolify Netlify CMS](https://github.com/hugolify/hugolify-netlify-cms)
 
 
