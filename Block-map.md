@@ -11,6 +11,7 @@ https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/bloc
 blocks:
   - type: map
     heading:
+      surtitle: ""
       title: ""
       text: ""
     location: {}
@@ -20,8 +21,10 @@ blocks:
 
 ## Netlify CMS
 - Map `object`
-  - title `string`
-  - text `string`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - location `map`
   - zoom `number` [1…20]
   - background `boolean`
