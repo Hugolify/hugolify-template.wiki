@@ -1,10 +1,10 @@
 Displays latest items from posts, projects, case studies or publications.
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/latest.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/latest.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_latest.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_latest.sass
 
 ## Frontmatter
 ```yml
