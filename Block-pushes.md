@@ -32,6 +32,7 @@ blocks:
 ## Netlify CMS
 - Pushes `object`
   - heading `object`
+    - surtitle `string`
     - title `string`
     - text `string`
   - column `number` [1…2]
