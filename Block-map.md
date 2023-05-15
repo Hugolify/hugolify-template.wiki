@@ -10,8 +10,9 @@ https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: map
-    title: ""
-    text: ""
+    heading:
+      title: ""
+      text: ""
     location: {}
     zoom: 13
     background: false
