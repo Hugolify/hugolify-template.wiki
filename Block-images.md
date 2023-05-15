@@ -10,8 +10,10 @@ https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: images
-    title: ""
-    text: ""
+    heading:
+      surtitle: ""
+      title: ""
+      text: ""
     items:
       image:
         src: ""
