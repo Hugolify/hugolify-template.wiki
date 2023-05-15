@@ -26,8 +26,10 @@ blocks:
 
 ## Netlify CMS
 - Images `object`
-  - title `string`
-  - text `string`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - items `list`
     - figure `object`
       - src `image`
