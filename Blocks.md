@@ -17,10 +17,6 @@
 - [Paragraph](block-paragraph)
 - [Pushes](block-pushes)
 - [Quote](block-quote)
-- Selected 
-  - casestudies
-  - persons
-  - posts
-  - projects
-  - publications
+- [Selected](block-selected)
+- [Testimonials](block-testimonials)
 - [Title](block-title)
