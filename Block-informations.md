@@ -10,8 +10,10 @@ https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: informations
-    title: ""
-    text: ""
+    heading:
+      surtitle: ""
+      title: ""
+      text: ""
     column: ""
     items:
       icon: ""
@@ -30,8 +32,10 @@ blocks:
 
 ## Netlify CMS
 - Informations `object`
-  - title `string`
-  - text `string`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - column `number` [2…6]
   - items `list`
     - icon `string`
