@@ -1,10 +1,10 @@
 Displays some cards informations in column. Icon, images and button are available
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/informations.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/informations.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_informations.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_informations.sass
 
 ## Frontmatter
 ```yml
