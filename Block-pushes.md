@@ -10,8 +10,10 @@ https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: pushes
-    title: ""
-    text: ""
+    heading:
+      surtitle: ""
+      title: ""
+      text: ""
     column: ""
     items:
       image:
@@ -29,8 +31,9 @@ blocks:
 
 ## Netlify CMS
 - Pushes `object`
-  - title `string`
-  - text `string`
+  - heading `object`
+    - title `string`
+    - text `string`
   - column `number` [1…2]
   - items `list`
     - image `object`
