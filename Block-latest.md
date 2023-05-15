@@ -22,16 +22,16 @@ blocks:
 
 ## Netlify CMS
 - Latest `object`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - section `select` (from availableTypeSection)
     - posts
     - projects
     - casestudies
     - persons
     - publications
-  - heading `object`
-    - surtitle `string`
-    - title `string`
-    - text `string`
   - count `number` [1…]
   - show_more `boolean`
   - background `boolean`
