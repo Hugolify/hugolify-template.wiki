@@ -10,15 +10,19 @@ https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: embed
-    title: ""
-    text: ""
+    heading:
+      surtitle: ""
+      title: ""
+      text: ""
     embed: ""
     background: false
 ```
 
 ## Netlify CMS
 - Embed `object`
-  - title `string`
-  - text `string`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - embed `text`
   - background `boolean`
