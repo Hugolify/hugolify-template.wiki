@@ -23,8 +23,10 @@ blocks:
 
 ## Netlify CMS
 - CTA `object`
-  - title `string`
-  - text `string`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - button `object`
     - text `string`
     - url `string`
