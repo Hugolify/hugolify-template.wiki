@@ -1,10 +1,10 @@
 Displays some images cards in column. Alignment and button are available
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/pushes.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/pushes.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_pushes.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_pushes.sass
 
 ## Frontmatter
 ```yml
