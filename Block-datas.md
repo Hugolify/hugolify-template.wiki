@@ -1,10 +1,10 @@
 Displays datas with gauges or not in column.
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/datas.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/datas.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_datas.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_datas.sass
 
 ## Frontmatter
 ```yml
