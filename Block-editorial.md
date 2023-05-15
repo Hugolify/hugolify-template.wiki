@@ -1,10 +1,10 @@
 Displays a block with content (title, text, button) on the left and image on the right (possible to reverse the direction). In mobile the image is first.
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/editorial.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/editorial.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_editorial.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_editorial.sass
 
 ## Frontmatter
 ```yml
