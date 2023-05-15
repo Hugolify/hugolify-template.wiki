@@ -1,0 +1,38 @@
+Displays some testimonials
+
+## HTML
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/testimonials.html
+
+## SASS
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_testimonials.sass
+
+## Frontmatter
+```yml
+blocks:
+  - type: title
+    heading:
+      surtitle: ""
+      title: ""
+      text: ""
+    items:
+      quote: ""
+      author:
+        title: ""
+        text: ""
+        image: 
+    background: false
+```
+
+## Netlify CMS
+- title `object`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
+  - items `object`
+    - quote `string`
+    - author `object`
+      - title `string`
+      - text `string`
+      - image `image`
+  - background `boolean`
