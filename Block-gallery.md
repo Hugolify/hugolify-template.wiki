@@ -10,11 +10,13 @@ https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: gallery
-    title: ""
-    text: ""
+    heading:
+      surtitle: ""
+      title: ""
+      text: ""
     column: ""
     gallery:
-      image
+      image:
         src: ""
         alt: ""
         legend: ""
@@ -24,8 +26,10 @@ blocks:
 
 ## Netlify CMS
 - Gallery `object`
-  - title `string`
-  - text `string`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - column `number` [3…6]
   - gallery `list`
     - image `object`
