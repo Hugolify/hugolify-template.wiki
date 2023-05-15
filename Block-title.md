@@ -10,7 +10,7 @@ https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: title
-    hugolify:
+    heading:
       surtitle: ""
       title: ""
     background: false
