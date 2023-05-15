@@ -1,17 +1,19 @@
 Displays a centered button.
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/cta.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/cta.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_cta.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_cta.sass
 
 ## Frontmatter
 ```yml
 blocks:
   - type: cta
-    title: ""
-    text: ""
+    heading:
+      surtitle: ""
+      title: ""
+      text: ""
     cta:
       text: ""
       url: ""
