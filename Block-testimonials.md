@@ -9,7 +9,7 @@ https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/bloc
 ## Frontmatter
 ```yml
 blocks:
-  - type: title
+  - type: testimonials
     heading:
       surtitle: ""
       title: ""
@@ -24,7 +24,7 @@ blocks:
 ```
 
 ## Netlify CMS
-- title `object`
+- testimonials `object`
   - heading `object`
     - surtitle `string`
     - title `string`
