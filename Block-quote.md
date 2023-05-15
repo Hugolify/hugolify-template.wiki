@@ -10,7 +10,7 @@ https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: quote
-    text: ""
+    quote: ""
     author:
       title: ""
       text: ""
@@ -21,7 +21,7 @@ blocks:
 
 ## Netlify CMS
 - Quote `object`
-  - text `string`
+  - quote `string`
   - author `object`
     - title `string`
     - text `string`
