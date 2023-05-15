@@ -1,10 +1,10 @@
 Displays a quote and its author.
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/quote.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/quote.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_quote.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_quote.sass
 
 ## Frontmatter
 ```yml
