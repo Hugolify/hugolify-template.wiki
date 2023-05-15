@@ -10,8 +10,10 @@ https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: chart
-    title: ""
-    text: ""
+    heading: ""
+      surtitle: ""
+      title: ""
+      text: ""
     grid: ""
     chart:
       type: ""
@@ -29,8 +31,10 @@ blocks:
 
 ## Netlify CMS
 - Chart `object`
-  - title `string`
-  - text `string`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - grid `select` [small, medium, large, full]
   - chart `object`
     - type `select` [bar, line, pie, polarArea, radar]
