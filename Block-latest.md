@@ -10,9 +10,11 @@ https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/bloc
 ```yml
 blocks:
   - type: latest
+    heading: ""
+      surtitle: ""
+      title: ""
+      text: ""
     section: ""
-    title: ""
-    text: ""
     count: ""
     show_more: true
     background: false
@@ -24,9 +26,12 @@ blocks:
     - posts
     - projects
     - casestudies
+    - persons
     - publications
-  - title `string`
-  - text `string`
+  - heading `object`
+    - surtitle `string`
+    - title `string`
+    - text `string`
   - count `number` [1…]
   - show_more `boolean`
   - background `boolean`
