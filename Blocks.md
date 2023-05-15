@@ -1,4 +1,4 @@
-19 blocks available
+20 blocks available
 
 - [Alert](block-alert)
 - [Call to action](block-cta)
