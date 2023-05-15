@@ -1,10 +1,10 @@
 Displays a centered figure image with legend and credit.
 
 ## HTML
-https://github.com/sebousan/hugolify-theme/blob/main/layouts/partials/blocks/templates/figure.html
+https://github.com/hugolify/hugolify-theme/blob/main/layouts/partials/blocks/templates/figure.html
 
 ## SASS
-https://github.com/sebousan/hugolify-theme/blob/main/assets/sass/components/blocks/_figure.sass
+https://github.com/hugolify/hugolify-theme/blob/main/assets/sass/components/blocks/_figure.sass
 
 ## Frontmatter
 ```yml
