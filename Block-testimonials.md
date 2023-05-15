@@ -34,5 +34,7 @@ blocks:
     - author `object`
       - title `string`
       - text `string`
-      - image `image`
+      - image `object`
+        - src `image`
+        - alt `string`
   - background `boolean`
