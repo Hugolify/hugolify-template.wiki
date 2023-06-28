@@ -1,3 +1,18 @@
+## Settings
+- [Install](Install)
+- [Update](Update)
+- [Commands](Commands)
+
+## Design System
+- [Framework](Framework)
+- [Content sections](content-sections)
+- [Blocks](Blocks)
+- [Customization](Customization)
+
+## Netlify
+- [Identity and Gateway](Netlify)
+- [Large Media](Netlify-Large-Media)
+
 ## Dependencies
 This template is composed of mods:
 
@@ -18,22 +33,6 @@ This template is composed of mods:
 * Persons statutes: [Hugolify theme persons statutes](https://github.com/hugolify/hugolify-theme-persons-statutes)
 * Admin: [Hugolify Netlify CMS](https://github.com/hugolify/hugolify-netlify-cms)
 
-
-## Settings
-- [Install](Install)
-- [Update](Update)
-- [Commands](Commands)
-
-## Design System
-- [Framework](Framework)
-- [Content sections](content-sections)
-- [Blocks](Blocks)
-- [Customization](Customization)
-
-## Netlify
-- [Identity and Gateway](Netlify)
-- [Large Media](Netlify-Large-Media)
-
 ## Development
 ### Hugo
 - [Post processing](Post-processing)
@@ -41,7 +40,7 @@ This template is composed of mods:
 ### SASS
 - [Guidelines](sass-guidelines)
 
-## Additional documentions 
+### Additional documentions 
 - [Hugo](https://gohugo.io/)
 - [Bootstrap](https://getbootstrap.com/)
 - [Netlify CMS](https://www.netlifycms.org/)
