@@ -3,6 +3,9 @@
 - [Update](Update)
 - [Commands](Commands)
 
+## Config
+- [CMS](CMS)
+
 ## Design System
 - [Framework](Framework)
 - [Content sections](content-sections)
