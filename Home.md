@@ -1,5 +1,3 @@
-- [Websites examples](example)
-
 ## Settings
 - [Install](Install)
 - [Update](Update)
@@ -7,6 +5,9 @@
 
 ## Config
 - [CMS](CMS)
+
+## Examples
+- [Websites examples](Websites-examples)
 
 ## Design System
 - [Framework](Framework)
