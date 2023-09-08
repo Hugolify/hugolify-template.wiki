@@ -1,57 +1,45 @@
 # CMS configuration
+Only if you want customize your Hugolify Admin you can create some settings files.
 
 ## Collections
 Create a `available-collections.js` file in `static/admin/app/settings`
 
+Example to have only Posts and Taxonomies (Categories and Tags)
 ```
-export const availableCollections = [
-    'posts',
-    'categories',
-    'tags',
-    'projects',
-    'projects_types',
-    'projects_tags',
-    'casestudies',
-    'publications',
-    'persons'
-];
+import posts from '../content/posts.js';
+import categories from '../content/categories.js';
+import tags from '../content/tags.js';
+
+export default [
+    posts,
+    categories,
+    tags
+]
 ```
 
 ## Blocks
 Create a `available-blocks.js` file in `static/admin/app/settings`
 
+
+Example to have a selection of available blocks
 ```
-export const availableBlocks = [
-    'alert',
-    'cta',
-    'informations',
-    'pushes',
-    'datas',
-    'map',
-    'quote',
-    'latest',
-    'editorial',
-    'embed',
-    'faq',
-    'figure',
-    'gallery',
-    'chart',
-    'images',
-    'paragraph',
-    'title'
-];
+export { block_alert } from "../blocks/alert.js"
+export { block_cta } from "../blocks/cta.js"
+export { block_pages } from "../blocks/pages.js"
+export { block_quote } from "../blocks/quote.js"
+export { block_editorial } from "../blocks/editorial.js"
+export { block_embed } from "../blocks/embed.js"
+export { block_faq } from "../blocks/faq.js"
+export { block_figure } from "../blocks/figure.js"
+export { block_form } from "../blocks/form.js"
+export { block_gallery } from "../blocks/gallery.js"
+export { block_images } from "../blocks/images.js"
+export { block_paragraph } from "../blocks/paragraph.js"
+export { block_testimonials } from "../blocks/testimonials.js"
+export { block_title } from "../blocks/title.js"
 ```
 
-## i18n
-
-### Locale
-Create a `locale.js` file in `static/admin/app/config`
-```
-export const locale = 'fr';
-export default locale;
-```
-
-### Multilingual
+## Multilingual
 Create a `available-languages.js` file in `static/admin/app/settings`
 ```
 export const availableLanguages = ['fr', 'en'];
