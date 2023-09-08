@@ -32,6 +32,4 @@ Hugolify SASS for posts grid
   @extend .row-cols-1
   @extend .row-cols-md-2
   @extend .row-cols-lg-3
-  > *
-    @extend .col
 ```
