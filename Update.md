@@ -1,9 +1,3 @@
-## Update with submodules
-
-```
-git pull --recurse-submodules
-```
-
 ## Upgrade your project with Hugolify-template
 
 ```
