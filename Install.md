@@ -4,7 +4,7 @@ https://github.com/hugolify/hugolify-template/generate
 
 ## Repository clone
 
-Clone with submodules
+Clone
 ```
 git clone git@github.com:hugolify/hugolify-template.git
 ```
