@@ -1,5 +1,5 @@
 ## Code
-Bootstrap in version 5.2 is used to support the theme.
+Bootstrap in version 5.3 is used to support the theme.
 
 To lighten and make the code more semantic and readable, as well as to facilitate site customizations, `@extend` of class are preferred.
 
