@@ -1,8 +1,9 @@
-## Use template 
+## Get template 
+### Use template 
 Create your repository with Hugolify template
 https://github.com/hugolify/hugolify-template/generate
 
-## Repository clone
+### Or repository
 
 Clone
 ```
