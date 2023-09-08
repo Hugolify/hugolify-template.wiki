@@ -6,7 +6,7 @@ https://github.com/hugolify/hugolify-template/generate
 
 Clone with submodules
 ```
-git clone git@github.com:hugolify/hugolify-template.git --recurse-submodules
+git clone git@github.com:hugolify/hugolify-template.git
 ```
 
 ## Package install
