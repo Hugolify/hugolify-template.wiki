@@ -8,7 +8,7 @@
 - Posts
 - Projects
 - Publications 
-- Real estates 
+- Real estates: https://github.com/Hugolify/hugolify-theme-realestates
 
 ## Taxonomies
 
