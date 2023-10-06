@@ -1,15 +1,25 @@
 ## Types
 
-- Posts
-- Pages
-- Projects
 - Case studies
+- Expertises
+- Pages
+- Persons
+- Places
+- Posts
+- Projects
 - Publications 
+- Real estates 
 
 ## Taxonomies
 
-- Categories (posts)
-- Tags (posts)
 - Authors (posts)
-- Types (projects)
+- Categories (posts)
+- Concerned (publications)
+- Persons (expertises)
+- Persons (realestates)
+- Places (persons)
+- Sellers (realestates)
+- Tags (posts)
 - Tags (projects)
+- Types (projects)
+- Types (realestates)
