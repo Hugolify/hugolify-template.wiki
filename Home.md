@@ -1,5 +1,6 @@
 ## Settings
 - [Install](Install)
+- [Setup](Setup)
 - [Update](Update)
 - [Commands](Commands)
 
