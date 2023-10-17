@@ -2,7 +2,7 @@ To replace or add style, structure, content…
 
 ## SASS
 A `_variables` file in the abstracts folder allows to add bootstrap variables.
-[Available list on Github](https://github.com/twbs/bootstrap/blob/v5.2.3/scss/_variables.scss)
+[Available list on Github](https://github.com/twbs/bootstrap/blob/v5.3.1/scss/_variables.scss)
 
 ### File override
 The sass files override is possible by keeping the same tree structure and allows to overwrite the style of the theme to replace it with a specific style.
@@ -38,32 +38,22 @@ layout
       item.html
 ```
 
-## Netlify CMS
-3 settings files are available to customize admin. See originals settings files here:
+## Decap CMS
+4 settings files are available to customize admin. See originals settings files here:
 ```
-static1
+static
   admin
     app
       settings
         available-blocks.js
         available-collections.js
         available-sections.js
-```
-
-The javascript files override is possible by keeping the same tree structure in `static2` folder.
-```
-static2
-  admin
-    app
-      settings
-        available-blocks.js
-        available-collections.js
-        available-sections.js
+        available-languages.js
 ```
 
 You could add some specifics blocks.
 ```
-static2
+static
   admin
     app
       blocks
@@ -72,7 +62,7 @@ static2
 
 Or specifics collections.
 ```
-static2
+static
   admin
     app
       content
