@@ -1,5 +1,6 @@
 ## Settings
 - [Install](Install)
+- [Setup](Setup)
 
 ## Design System
 - [Content sections](content-sections)
