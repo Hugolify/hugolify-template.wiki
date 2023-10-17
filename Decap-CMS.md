@@ -1,4 +1,4 @@
-# CMS configuration
+# Decap CMS configuration
 Only if you want customize your Hugolify Admin you can create some settings files.
 
 ## Collections
@@ -37,6 +37,18 @@ export { block_images } from "../blocks/images.js"
 export { block_paragraph } from "../blocks/paragraph.js"
 export { block_testimonials } from "../blocks/testimonials.js"
 export { block_title } from "../blocks/title.js"
+```
+
+## Sections
+Create a `available-sections.js` file in `static/admin/app/settings`
+
+
+Example to have a selection of available sections for specific blocks
+```
+export const availableSections = [
+    'posts' ,
+    'projects'
+]
 ```
 
 ## Multilingual
