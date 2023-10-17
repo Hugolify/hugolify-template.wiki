@@ -5,7 +5,7 @@
 - [Commands](Commands)
 
 ## Config
-- [CMS](CMS)
+- [Decap CMS](Decap-CMS)
 
 ## Examples
 - [Websites examples](Websites-examples)
