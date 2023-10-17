@@ -1,11 +1,13 @@
 ## Types
 
 - Case studies: https://github.com/Hugolify/hugolify-theme-casestudies
+- Events: https://github.com/Hugolify/hugolify-theme-events
 - Expertises: https://github.com/Hugolify/hugolify-theme-expertises
 - Pages: https://github.com/Hugolify/hugolify-theme-pages
 - Persons: https://github.com/Hugolify/hugolify-theme-persons
 - Places: https://github.com/Hugolify/hugolify-theme-places
 - Posts: https://github.com/Hugolify/hugolify-theme-posts
+- Products: https://github.com/Hugolify/hugolify-theme-products
 - Projects: https://github.com/Hugolify/hugolify-theme-projects
 - Publications: https://github.com/Hugolify/hugolify-theme-publications
 - Real estates: https://github.com/Hugolify/hugolify-theme-realestates
@@ -14,6 +16,7 @@
 
 - Authors (posts): https://github.com/Hugolify/hugolify-theme-posts-authors
 - Categories (posts): https://github.com/Hugolify/hugolify-theme-posts-categories
+- Categories (products): https://github.com/Hugolify/hugolify-theme-products-categories
 - Categories (publications): https://github.com/Hugolify/hugolify-theme-publications-categories
 - Concerned (publications): https://github.com/Hugolify/hugolify-theme-publications-concerned
 - Expertises (persons): https://github.com/Hugolify/hugolify-theme-persons-expertises
