@@ -51,8 +51,14 @@ export const availableSections = [
 ]
 ```
 
-## Multilingual
+## Multilingual content edition
 Create a `available-languages.js` file in `static/admin/app/settings`
 ```
 export const availableLanguages = ['fr', 'en'];
+```
+
+## Interface language
+Create a `locale.js` file in `static/admin/app/config`
+```
+export const locale = 'fr'; // or 'en'
 ```
