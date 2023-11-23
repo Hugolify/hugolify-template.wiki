@@ -3,7 +3,7 @@
 - Case studies: https://github.com/Hugolify/hugolify-theme-casestudies
 - Events: https://github.com/Hugolify/hugolify-theme-events
 - Expertises: https://github.com/Hugolify/hugolify-theme-expertises
-- Pages: https://github.com/Hugolify/hugolify-theme-pages
+- Pages (in Core theme)
 - Persons: https://github.com/Hugolify/hugolify-theme-persons
 - Places: https://github.com/Hugolify/hugolify-theme-places
 - Posts: https://github.com/Hugolify/hugolify-theme-posts
