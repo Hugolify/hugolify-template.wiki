@@ -24,7 +24,7 @@ This template is composed of mods:
 
 * List of contents : [Content sections](content-sections)
 * Core theme: [Hugolify theme](https://github.com/hugolify/hugolify-theme)
-* Admin: [Hugolify Netlify CMS](https://github.com/hugolify/hugolify-netlify-cms)
+* Admin: [Hugolify Decap CMS](https://github.com/hugolify/hugolify-decap-cms)
 
 ## Development
 ### Hugo
