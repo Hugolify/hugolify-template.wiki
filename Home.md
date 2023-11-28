@@ -27,6 +27,8 @@ This template is composed of mods:
 * Admin: [Hugolify Decap CMS](https://github.com/hugolify/hugolify-decap-cms)
 
 ## Development
+### Prettier
+- [Setup](Prettier) 
 ### Hugo
 - [Post processing](Post-processing)
 
