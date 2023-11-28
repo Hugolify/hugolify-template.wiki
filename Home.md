@@ -29,6 +29,8 @@ This template is composed of mods:
 ## Development
 ### Prettier
 - [Setup](Prettier) 
+### Release-it
+- [Usage](Release-it) 
 ### Hugo
 - [Post processing](Post-processing)
 
